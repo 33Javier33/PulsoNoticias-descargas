@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-1.0.2.apk",
-  "sha256": "131604157677af42b9261c648f39fc1a7f6b8f5ee60edf05c185241eec3be798",
-  "notas": "• El buscador ahora encuentra noticias en todo internet, no solo en la portada"
+  "versionCode": 4,
+  "versionName": "1.1.0",
+  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-1.1.0.apk",
+  "sha256": "2491d34e887843cd798834e098aca52dd98665598dcaabc36bcaffc22f801eca",
+  "notas": "• Lee la noticia completa dentro de la app, con Modo lectura\n• Comparte en WhatsApp, Facebook, Instagram, X, Telegram y Messenger"
 }
