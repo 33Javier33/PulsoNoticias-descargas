@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.3.0",
-  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-1.3.0.apk",
-  "sha256": "489de3ce5f739b0a4ad432438e11ad37a794ad99d34e7b0d026b2a9aa682fe67",
-  "notas": "• Al escuchar una noticia, se marca la palabra que suena y la pantalla baja sola\n• El noticiero muestra el texto que va leyendo\n• Mejoras para teléfonos con Android sin actualizar"
+  "versionCode": 7,
+  "versionName": "1.4.0",
+  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-1.4.0.apk",
+  "sha256": "7e6bb57e84019cf5e9b02b22d273bc119b88ea274068bc7688b814adbd7f1e7f",
+  "notas": "• Mientras la voz lee, toca cualquier palabra y sigue desde ahí\n• Al pausar y continuar, retoma en la misma palabra\n• Nuevo: sigue una noticia y recibe un aviso cuando haya novedades"
 }
