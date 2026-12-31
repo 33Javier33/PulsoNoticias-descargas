@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.6.1",
-  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-1.6.1.apk",
-  "sha256": "2543531f530e7fa4d17c920c85d12111cb99a4835a441e02aa0b5d528bbf4ef4",
-  "notas": "• En vivo: los titulares pasan más lento, para alcanzar a leerlos\n• La franja En vivo queda fija arriba en todas las pantallas\n• Mantén el dedo sobre un titular para detenerlo, o tócalo para leer la noticia"
+  "versionCode": 12,
+  "versionName": "1.7.0",
+  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-1.7.0.apk",
+  "sha256": "01da3cefd059d66d44f323bbe0e551184330a13474627f31997206e4a86933db",
+  "notas": "• Los enlaces de referencia se abren como una noticia más: en español y con voz\n• En las páginas de los medios, nuevo botón Leer y escuchar en español\n• Atrás vuelve a la noticia desde la que tocaste el enlace"
 }
