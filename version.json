@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.0",
-  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-1.2.0.apk",
-  "sha256": "0fe72369ee8958979bf4d5cca360df3ff49eb90857810041a398921a03468e5c",
-  "notas": "• Las noticias del buscador se leen completas dentro de la app\n• Enlaces mucho más cortos al compartir\n• Buscador más preciso"
+  "versionCode": 6,
+  "versionName": "1.3.0",
+  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-1.3.0.apk",
+  "sha256": "489de3ce5f739b0a4ad432438e11ad37a794ad99d34e7b0d026b2a9aa682fe67",
+  "notas": "• Al escuchar una noticia, se marca la palabra que suena y la pantalla baja sola\n• El noticiero muestra el texto que va leyendo\n• Mejoras para teléfonos con Android sin actualizar"
 }
