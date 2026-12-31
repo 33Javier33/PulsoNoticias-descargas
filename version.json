@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.7.0",
-  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-1.7.0.apk",
-  "sha256": "01da3cefd059d66d44f323bbe0e551184330a13474627f31997206e4a86933db",
-  "notas": "• Los enlaces de referencia se abren como una noticia más: en español y con voz\n• En las páginas de los medios, nuevo botón Leer y escuchar en español\n• Atrás vuelve a la noticia desde la que tocaste el enlace"
+  "versionCode": 13,
+  "versionName": "2.0.0",
+  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-2.0.0.apk",
+  "sha256": "458cf9882062f71259d0e668f8b947ec1dc6bb3ddd517e52b71dd6316ab4c7b8",
+  "notas": "• Tu pulso de hoy: un aviso diario a la hora que elijas, para leer o escuchar\n• Portada a tu gusto y sección Para ti\n• Alertas de último minuto\n• La voz sigue con la pantalla apagada, con controles en los audífonos\n• Compara cómo cuenta la noticia cada medio\n• Dólar, UF, sismos y fútbol\n• Lee sin internet lo guardado con wifi"
 }
