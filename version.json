@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.5.0",
-  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-1.5.0.apk",
-  "sha256": "bc1112d7373a0c08eacee68c0c12a105c8b3d5e4c8cf5850eb828b9e54318e0e",
-  "notas": "• Fotos y videos de la página dentro de cada noticia; toca una foto para verla en grande\n• Enlaces de referencia, temas, tiempo de lectura y tamaño de letra\n• Busca la foto de las noticias que llegaban sin una\n• Las noticias que sigues ahora muestran otras relacionadas"
+  "versionCode": 10,
+  "versionName": "1.6.0",
+  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-1.6.0.apk",
+  "sha256": "4c2dad5161611b9492bc46f81602f878684ae8d050e3121e66e6f6fc1fc9ebe7",
+  "notas": "• El tiempo: la temperatura actual arriba, junto a En vivo\n• Tócala para ver el pronóstico por hora y de los próximos días\n• Usa tu ubicación aproximada o la ciudad que elijas\n• El noticiero en voz también dice el tiempo"
 }
