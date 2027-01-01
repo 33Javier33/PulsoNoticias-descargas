@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "2.0.0",
-  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-2.0.0.apk",
-  "sha256": "458cf9882062f71259d0e668f8b947ec1dc6bb3ddd517e52b71dd6316ab4c7b8",
-  "notas": "• Tu pulso de hoy: un aviso diario a la hora que elijas, para leer o escuchar\n• Portada a tu gusto y sección Para ti\n• Alertas de último minuto\n• La voz sigue con la pantalla apagada, con controles en los audífonos\n• Compara cómo cuenta la noticia cada medio\n• Dólar, UF, sismos y fútbol\n• Lee sin internet lo guardado con wifi"
+  "versionCode": 14,
+  "versionName": "2.1.0",
+  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-2.1.0.apk",
+  "sha256": "859d7d73b8671d11d6f09962c0e4f0e2169fc0a477c8ffcf3e3573e76861e0f3",
+  "notas": "• Historia: busca cualquier tema (por ejemplo, primera guerra mundial) y léelo o escúchalo en la app, con fotos.\n• Un día como hoy: qué pasó en esta fecha.\n• Libros: más de 800 clásicos gratis para leer, con capítulos; recuerda dónde quedaste.\n• Audiolibros: más de 480, con la pantalla apagada y a la velocidad que prefieras."
 }
