@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "2.4.0",
-  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-2.4.0.apk",
-  "sha256": "3fc8941004aa1fab206283bcb7ec02913776117a6706f66e2d62df3fbd03523e",
-  "notas": "• Los libros y los temas de historia se abren en la misma línea donde quedaste, aunque cierres la app. También guarda el lugar cuando los escuchas.\n• Toca una palabra y elige «Dejar mi marca aquí» para volver a ese punto cuando quieras.\n• Historia: «Sigue donde quedaste» muestra tus temas empezados y cuánto llevas."
+  "versionCode": 18,
+  "versionName": "2.5.0",
+  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-2.5.0.apk",
+  "sha256": "8ac27bd04be29e64838efb06d58d92d26997ef77ceb8d5a314293fe35d1beff8",
+  "notas": "• Nuevo «Segundo a segundo»: lo que se está publicando en este momento, con la hora exacta. Se actualiza solo y también se puede escuchar.\n• Toca «EN VIVO», arriba, para abrirlo desde cualquier pantalla.\n• «Tu pulso de hoy» ahora trae lo más importante de las últimas horas."
 }
