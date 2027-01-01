@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "2.2.0",
-  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-2.2.0.apk",
-  "sha256": "da6ae41f6b4fe945f1b831fb7885e82832876a1e62e8b8af7f019313456fa007",
-  "notas": "• Ciencia ficción: sección nueva en Libros con 282 obras, de Wells, Verne, Burroughs, Lovecraft y muchos más.\n• Los libros que solo existen en inglés se traducen solos al español, capítulo por capítulo, y quedan guardados en tu teléfono.\n• Varios clásicos, como La guerra de los mundos, ahora se pueden escuchar y también leer."
+  "versionCode": 16,
+  "versionName": "2.3.0",
+  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-2.3.0.apk",
+  "sha256": "e9611ae2bb6f7c6af8b4e8ed6c64b3585d0de5531765fa9da557e7791e2dc53f",
+  "notas": "• Toca cualquier palabra de una noticia, un libro o un tema de historia y elige «Escuchar desde aquí»: la voz empieza justo ahí.\n• Desde el mismo menú también puedes escuchar desde el principio."
 }
