@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "2.5.0",
-  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-2.5.0.apk",
-  "sha256": "8ac27bd04be29e64838efb06d58d92d26997ef77ceb8d5a314293fe35d1beff8",
-  "notas": "• Nuevo «Segundo a segundo»: lo que se está publicando en este momento, con la hora exacta. Se actualiza solo y también se puede escuchar.\n• Toca «EN VIVO», arriba, para abrirlo desde cualquier pantalla.\n• «Tu pulso de hoy» ahora trae lo más importante de las últimas horas."
+  "versionCode": 19,
+  "versionName": "2.6.0",
+  "url": "https://raw.githubusercontent.com/33Javier33/PulsoNoticias-descargas/main/PulsoNoticias-2.6.0.apk",
+  "sha256": "3801ee37c1864455d75eefb23244362e5f6a73b5510f14eddd6dc3f301399f37",
+  "notas": "• Nueva sección «Cursos»: 221 cursos y libros para aprender inteligencia artificial, programación, matemáticas, física, química, biología, idiomas y más.\n• Se leen y se escuchan dentro de la app, con fórmulas, código y tablas, y se guarda el lugar donde quedas.\n• Busca un tema y te muestra las lecciones que lo explican."
 }
